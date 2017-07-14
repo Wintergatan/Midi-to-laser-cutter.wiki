@@ -1,4 +1,3 @@
-# Music box and strip measurements
    * A: **69,7 mm** : The height of the strip
    * B: **3 mm** The diameter of a hole
    * C: **57 mm** The distance from the lower C to the highest A. (dividing this value per 19, we will obtain the height between two lines)
